@@ -11,9 +11,9 @@ Menu::Menu() {
     graf.wczytajPlik("a280.tsp"); // Domyślny plik, jeśli istnieje
 
     liczbaMrowek = 50; // Liczba "robotników", których wypuszczamy na mapę w jednej turze
-    alpha = 1.0; // Waga Feromonu. Instynkt stadny. To parametr decydujący o tym, jak bardzo mrówka sugeruje się zapachem zostawionym przez inne mrówki.
+    alpha = 0.5; // Waga Feromonu. Instynkt stadny. To parametr decydujący o tym, jak bardzo mrówka sugeruje się zapachem zostawionym przez inne mrówki.
     beta = 5.0; // Waga Odległości. Instynkt indywidualny. To parametr decydujący o tym, jak bardzo mrówka sugeruje się odległością do celu.
-    rho = 0.5; // Współczynnik parowania feromonu (0.0 - 1.0). Im wyższy, tym szybciej feromon znika z krawędzi.
+    rho = 0.1; // Współczynnik parowania feromonu (0.0 - 1.0). Im wyższy, tym szybciej feromon znika z krawędzi.
 }
 
 void Menu::wyswietlAktualneParametry() {
